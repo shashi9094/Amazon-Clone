@@ -1,0 +1,408 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.nevbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex; 
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nev-logo{
+    height: 50px;
+    width: 100px;
+}
+
+
+.logo{
+    background-image:url("ama.webp") ;
+    height:50px ;
+    width: 100%;
+    background-size:cover;
+    
+}
+.border{
+    border:1.5px solid transparent ;
+}
+.border:hover{
+    border:1px solid white;
+}
+
+/* box2 */
+.add_1{
+    color:#cccccc ;
+    font-size: 0.8rem;
+    margin-left: 15px;
+}
+.add_2{
+    font-size: 1rem;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+/* box3 */
+
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 620px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+.nav-search:hover{
+    border: 2px solid orange;
+}
+
+
+.Search-select{
+    background-color:#f3f3f3;
+    width:50px;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius:5px;
+    border: none;
+}
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+    
+
+}
+
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #febd68;
+    border-top-right-radius:4px ;
+    border-bottom-right-radius:4px ;
+    color: #0f1111;
+
+}
+/* box4 */
+
+.language{
+    height: 55px;
+    width: 70px;
+    border: none;
+    color: #0f1111;
+    font-size: 14px;
+    font-family: Arial;
+    margin: 0px 1px;
+    border: none;
+    justify-content: center;
+    text-align: center;
+}
+
+
+.language-line2{
+    width: 55px;
+    height: 50px ;
+    font-size: 14x;
+    font-family: Arial;
+    color: #d6d6d6;
+    display: flex;
+    border: none;
+    justify-content: center;
+    text-align: center;
+    margin:1px;
+    padding: 0 2px 5px 7px;
+      
+}
+
+
+.language-line3{
+    width: 46px;
+    height: 45px;
+    color: #d6d6d6;
+    font-size: 14px;
+    font-family:arial ;
+    align-items: center;
+    display: flex;
+    display: flex;
+    border: none;
+    justify-content: center;
+    text-align: center;
+}
+   
+
+
+.language-line4{
+    width: 44px;
+    height: 19px;
+    font-size: 14px;
+    font-family: arial;
+    color: #f6f6f6;
+    display: flex;
+    align-items: center;
+    border: none;
+    justify-content: center;
+    
+    
+}
+
+
+
+.flag{
+    background-image: url("flag.webp");
+    width: 22px;
+    height: 16px;
+    background-size: cover;
+    text-align: center;
+    justify-content: center;
+    border: none;
+    display: flex;
+    margin: 0 2px 1px 0;
+}
+
+
+.select-language{
+    font-size: 1rem;
+    font-family: arial;
+    color: #ffffff;
+    display: flex;
+    border: none;
+    justify-content: center;
+    text-align: center;
+    font-weight: 700;
+   
+    
+}
+/* box5 */
+
+.nav-line1{
+    font-size: 0.7rem;
+    
+
+}
+
+.nav-line2{
+    font-size: 0.85rem;
+    font-weight: 700;
+
+}
+
+/* b0x7 */
+
+.nav-cart i{
+    font-size:30px ;
+
+}
+
+.nav-cart{
+    font-size: 0.85rem;
+    font-weight: 7m00;
+}
+
+/* panel */
+.panel{
+    background-color: #222f3d;
+    height: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    font-size: o.85rem;
+
+}
+
+.panel-opps p{
+    display: inline;
+    width: 95%;
+    margin-left: 10px;
+}
+
+/* hero section */
+.hero-section{
+    background-image: url("PC_Hero.jpg");
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-items: flex-end;
+    
+
+}
+
+.hero-massage{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    width: 90%;
+    margin-bottom: 30px;
+    
+}
+.hero-massage a{
+    color: #007155;
+}
+
+/* shop-section */
+.box{
+    
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+
+}
+
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background: #e2e7e6;
+    
+}
+
+.box-images{
+    height: 300px;
+    background-size: cover;
+    margin: 1rem 0 1rem;
+   
+}
+.box-content{
+    margin: 0rem 1rem 0rem 1rem;
+}
+
+.box-content p{
+    color: #007155 ;
+}
+
+/* footer */
+
+footer{
+    margin-top: 15px;
+}
+
+
+.foot-panel1{
+    background-color:#37475a ;
+    color:white;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+}
+
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height:300px ;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.foot-panel2 a{
+    display: block;
+}
+
+ul{
+    margin-top: 20px;
+}
+
+ul a{
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+    display: block;
+}
+
+.foot-panel3{
+    color: white;
+    border-top: 0.5px solid white;
+    height: 70px;
+    background-color: #222f3d;
+    height: 68px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+.logo2{
+    background-image:url("ama.webp") ;
+    height:50px ;
+    background-size:cover;
+    width: 100px;
+}
+
+.lan-details{
+    height: 34px;
+    width: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 70px;
+    margin-top: 18px;
+}
+.information1{
+    height: 34px;
+    width: 132px;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-right: 4px;
+   
+}
+.information1 p{
+    padding: 0px 10px;
+}
+
+.information2{
+    height: 34px;
+    width: 90px;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.flag1{
+    background-image: url("flag.webp");
+    height: 12px;
+    width: 18px;
+    justify-content:center;
+    align-items: center;
+    margin-right:5px;
+}
+.foot-panel4{
+    background-color: #0f1111;
+    color: white;
+    height: 80px;
+    font-size: 0.7rem;
+    text-align: center;
+   
+
+}
+
+.pages{
+    font-size: 0.7rem;
+    text-align: center;
+    padding-top:25px;
+}
+
+.copyrights{
+   padding-top: 5px;
+}
